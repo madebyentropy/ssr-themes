@@ -60,7 +60,7 @@ export const Route = createRootRoute({
       {title: 'ssr-themes'},
       {
         name: 'description',
-        content: 'SSR-safe theming',
+        content: 'ssr-safe theming',
       },
     ],
     links: [

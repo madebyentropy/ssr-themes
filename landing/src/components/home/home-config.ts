@@ -82,56 +82,56 @@ export const frameworks = [
   {
     value: 'astro',
     label: 'Astro',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Bind the React island once, then call useTheme() in a tiny select.',
   },
   {
     value: 'next',
     label: 'Next.js',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Bind the React client helper once, then switch themes from a client component.',
   },
   {
     value: 'nuxt',
     label: 'Nuxt',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Use the Vue binding in a small select component.',
   },
   {
     value: 'react-router',
     label: 'React Router',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Load theme state in the root route, then call useTheme() in a tiny route component.',
   },
   {
     value: 'solid',
     label: 'Solid',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Read selected() and call setSelected(...) from a Solid component.',
   },
   {
     value: 'svelte',
     label: 'SvelteKit',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Use the Svelte stores from useTheme() in a tiny select.',
   },
   {
     value: 'tanstack',
     label: 'TanStack Start',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Bind the React helper once, then call useTheme() in a route component.',
   },
   {
     value: 'other',
     label: 'Other',
-    secondaryTitle: 'Theme switcher',
+    secondaryTitle: 'theme switcher',
     secondaryDescription:
       'Bind the client helper once and call useTheme() anywhere.',
   },

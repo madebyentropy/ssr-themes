@@ -158,30 +158,25 @@ function IndexPage() {
                     command={installCommand}
                   />
                 </div>
-                <div className="flex flex-col gap-2">
-                  <span className="text-[0.7rem] text-muted-foreground/80">
-                    Live demos
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {liveDemoLinks.map(link => (
-                      <Button
-                        key={link.href}
-                        asChild
-                        variant="outline"
-                        size="sm"
-                        className="bg-card/70 backdrop-blur"
+                <div className="flex flex-wrap gap-2">
+                  {liveDemoLinks.map(link => (
+                    <Button
+                      key={link.href}
+                      asChild
+                      variant="outline"
+                      size="sm"
+                      className="bg-card/70 backdrop-blur"
+                    >
+                      <a
+                        target="_blank"
+                        href={link.href}
                       >
-                        <a
-                          target="_blank"
-                          href={link.href}
-                        >
-                          {link.label}
+                        {link.label}
 
-                          <ArrowUpRight className="size-3 opacity-50" />
-                        </a>
-                      </Button>
-                    ))}
-                  </div>
+                        <ArrowUpRight className="size-3 opacity-50" />
+                      </a>
+                    </Button>
+                  ))}
                 </div>
               </div>
             </section>
@@ -209,7 +204,7 @@ function IndexPage() {
               />
             </div>
             <CodeSnippetCard
-              title="SSR setup"
+              title="ssr setup"
               description={
                 <>
                   Read the cookie on the server,
