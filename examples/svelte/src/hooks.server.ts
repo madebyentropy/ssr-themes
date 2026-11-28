@@ -1,4 +1,4 @@
-import type {Handle} from '@sveltejs/kit';
+import type {Handle} from '@sveltejs/kit/hooks';
 
 import {
   getThemeState,
@@ -6,7 +6,7 @@ import {
   renderThemeHtmlAttributes,
   renderThemeScript,
   themeScriptPlaceholder,
-} from '$lib/theme';
+} from './lib/theme';
 
 export const handle: Handle = async ({
   event,

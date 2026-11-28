@@ -8,14 +8,10 @@ import type {
 } from './types';
 
 type RegisterThemeAttribute =
-  | Attribute
-  | readonly Attribute[]
-  | undefined;
+  Attribute | readonly Attribute[] | undefined;
 
 type RegisterThemeRenderMode =
-  | 'jsx'
-  | 'html-attrs'
-  | 'html-string';
+  'jsx' | 'html-attrs' | 'html-string';
 
 const escapeHtmlAttribute = (value: string) =>
   value
@@ -82,9 +78,7 @@ const toThemeHtmlAttributes = <
 
 const renderThemeAttributes = <
   TAttribute extends
-    | Attribute
-    | readonly Attribute[]
-    | undefined,
+    Attribute | readonly Attribute[] | undefined,
 >(
   props: ThemeHtmlProps<TAttribute>,
 ) => {
@@ -211,8 +205,7 @@ export function registerTheme<
     renderMode,
   } = options;
   const attribute = (options.attribute ?? 'class') as
-    | Attribute
-    | readonly Attribute[];
+    Attribute | readonly Attribute[];
   const props = {} as ThemeHtmlProps<TAttribute>;
   const dataProps = props as ThemeHtmlProps<Attribute>;
 

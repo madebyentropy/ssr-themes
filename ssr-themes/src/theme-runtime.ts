@@ -164,11 +164,9 @@ export const getTheme = <
 >(
   cookieName: string,
   fallback:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined,
+    WithSystem<TTheme, TEnableSystem> | undefined,
   selected:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined,
+    WithSystem<TTheme, TEnableSystem> | undefined,
   themes?: ThemeOptions<
     TTheme,
     TEnableSystem
@@ -199,8 +197,7 @@ export const getTheme = <
   }
 
   let theme:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
 
   try {
     theme = decodeThemeCookieValue<

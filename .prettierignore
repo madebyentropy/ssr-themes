@@ -2,6 +2,7 @@
 .svelte-kit
 .astro
 .nuxt
+.react-router
 .vinxi
 dist
 build

@@ -36,13 +36,11 @@ type DataAttribute = `data-${string}`;
 export type Attribute = DataAttribute | 'class';
 
 type RegisterThemeAttribute =
-  | Attribute
-  | readonly Attribute[];
+  Attribute | readonly Attribute[];
 
 type ThemeAttributeUnion<
   TAttribute extends
-    | RegisterThemeAttribute
-    | undefined,
+    RegisterThemeAttribute | undefined,
 > = TAttribute extends readonly (infer TMember)[]
   ? Extract<TMember, Attribute>
   : TAttribute extends Attribute
@@ -84,8 +82,7 @@ export interface ThemeState<
 > {
   /** Selected theme preference */
   selected?:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
   /** Concrete theme applied to the document */
   resolved?: TTheme | undefined;
   /** Current browser system theme */
@@ -161,13 +158,10 @@ export interface ThemeOptions<
   cookie?: CookieOptions | undefined;
   /** Selected theme used when no stored preference is available */
   defaultTheme?:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
   /** HTML attribute target used to apply the active theme */
   attribute?:
-    | Attribute
-    | readonly Attribute[]
-    | undefined;
+    Attribute | readonly Attribute[] | undefined;
   /** Maps theme names to the values written to HTML attributes */
   valueMap?: ThemeValueMap<TTheme> | undefined;
 }
@@ -222,8 +216,7 @@ export type ThemeStyle = Record<
  */
 export type ThemeHtmlProps<
   TAttribute extends
-    | RegisterThemeAttribute
-    | undefined = 'class',
+    RegisterThemeAttribute | undefined = 'class',
 > = {
   className?: string;
   suppressHydrationWarning?: true;
@@ -247,8 +240,7 @@ export type ThemeHtmlProps<
  */
 export type ThemeHtmlAttributes<
   TAttribute extends
-    | RegisterThemeAttribute
-    | undefined = 'class',
+    RegisterThemeAttribute | undefined = 'class',
 > = {
   class?: string;
   style?: string;
@@ -266,24 +258,19 @@ export interface RegisterThemeOptions<
   TTheme extends string = LightOrDark,
   TEnableSystem extends boolean = true,
   TAttribute extends
-    | RegisterThemeAttribute
-    | undefined = 'class',
+    RegisterThemeAttribute | undefined = 'class',
 > extends Pick<
   ThemeOptions<TTheme, TEnableSystem>,
   'valueMap' | 'enableColorScheme'
 > {
   /** Selected theme name for SSR and hydration state */
   selected?:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
   /** Literal theme name to apply to the html element */
   resolved?: TTheme | undefined;
   /** Render output as JSX props, an HTML attrs object, or an HTML attribute string */
   renderMode?:
-    | 'jsx'
-    | 'html-attrs'
-    | 'html-string'
-    | undefined;
+    'jsx' | 'html-attrs' | 'html-string' | undefined;
   /** Same attribute config used by ThemeProvider and themeScript() */
   attribute?: TAttribute | undefined;
   /** Optional class name to merge with the theme class */

@@ -37,8 +37,7 @@ export interface ThemeControllerOptions<
     ThemeScriptRuntimeOptions<TTheme> {
   disableTransition?: boolean | undefined;
   initial?:
-    | ThemeState<TTheme, TEnableSystem>
-    | undefined;
+    ThemeState<TTheme, TEnableSystem> | undefined;
   nonce?: string | undefined;
 }
 
@@ -80,8 +79,7 @@ export interface ThemeControllerSnapshot<
   TEnableSystem extends boolean = true,
 > {
   selected:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
   forced: TTheme | undefined;
   resolved: Exclude<TTheme, 'system'> | undefined;
   system: LightOrDark | undefined;
@@ -147,8 +145,7 @@ type ThemeControllerOptionSource<
     | undefined;
   forced?: TTheme | undefined;
   initial?:
-    | ThemeState<TTheme, TEnableSystem>
-    | undefined;
+    ThemeState<TTheme, TEnableSystem> | undefined;
   nonce?: string | undefined;
   themes?: readonly TTheme[] | undefined;
   valueMap?:
@@ -169,8 +166,7 @@ type ResolvedThemeState<
   TEnableSystem extends boolean,
 > = {
   selected:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
   resolved: LiteralTheme<TTheme> | undefined;
   system: LightOrDark | undefined;
 };
@@ -396,13 +392,11 @@ export function createThemeController<
       (options.resolvedDefaultTheme === 'system'
         ? undefined
         : options.resolvedDefaultTheme)) as
-      | LiteralTheme<TTheme>
-      | undefined;
+      LiteralTheme<TTheme> | undefined;
 
   const normalizeThemeValue = (
     value:
-      | WithSystem<TTheme, TEnableSystem>
-      | undefined,
+      WithSystem<TTheme, TEnableSystem> | undefined,
   ) => {
     if (
       value !== 'system' ||
@@ -412,14 +406,12 @@ export function createThemeController<
     }
 
     return getFallbackLiteralTheme() as
-      | WithSystem<TTheme, TEnableSystem>
-      | undefined;
+      WithSystem<TTheme, TEnableSystem> | undefined;
   };
 
   const resolveThemeValue = (
     value:
-      | WithSystem<TTheme, TEnableSystem>
-      | undefined,
+      WithSystem<TTheme, TEnableSystem> | undefined,
   ) => {
     const normalizedValue = normalizeThemeValue(value);
 
@@ -517,17 +509,14 @@ export function createThemeController<
     (theme === 'system' || hasStoredTheme());
 
   const getCookieColorScheme = ():
-    | LightOrDark
-    | undefined =>
+    LightOrDark | undefined =>
     (systemTheme ??
       (!isServer ? getSystemTheme() : undefined)) as
-      | LightOrDark
-      | undefined;
+      LightOrDark | undefined;
 
   const getCookieState = (
     nextTheme:
-      | WithSystem<TTheme, TEnableSystem>
-      | undefined,
+      WithSystem<TTheme, TEnableSystem> | undefined,
   ) => {
     if (!nextTheme) {
       return undefined;

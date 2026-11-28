@@ -582,7 +582,7 @@ import {
   renderThemeHtmlAttributes,
   renderThemeScript,
   themeScriptPlaceholder,
-} from '$lib/theme';
+} from './lib/theme';
 
 export const handle = async ({event, resolve}) => {
   const themeState = getThemeState(
@@ -611,7 +611,7 @@ export const load = ({locals}) => ({
 
 <!-- src/routes/+layout.svelte -->
 <script lang="ts">
-  import {ThemeProvider} from '$lib/theme';
+  import {ThemeProvider} from '../lib/theme';
   let {data, children} = $props();
 </script>
 
@@ -660,7 +660,7 @@ export const renderThemeScript = () =>
 
 <!-- src/lib/theme-switcher.svelte -->
 <script lang="ts">
-  import {useTheme} from '$lib/theme';
+  import {useTheme} from './theme';
 
   const {setSelected, selected} = useTheme();
 

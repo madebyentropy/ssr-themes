@@ -19,8 +19,7 @@ type TransformResult = {
 };
 
 let inlineScriptSourcePromise:
-  | Promise<string>
-  | undefined;
+  Promise<string> | undefined;
 
 const loadInlineScriptSource = async () => {
   const result = (await transform(

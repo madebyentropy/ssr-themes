@@ -1,11 +1,7 @@
 import type {FrameworkId} from '@/lib/shiki';
 
 export type ThemeValue =
-  | 'system'
-  | 'light'
-  | 'dark'
-  | 'quartz'
-  | 'abyss';
+  'system' | 'light' | 'dark' | 'quartz' | 'abyss';
 
 export type ThemeOption = {
   value: ThemeValue;

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import ThemeSwitcher from '$lib/theme-switcher.svelte';
+  import ThemeSwitcher from '../lib/theme-switcher.svelte';
 </script>
 
 <div
