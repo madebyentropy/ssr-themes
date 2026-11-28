@@ -240,6 +240,15 @@ function IndexPage() {
             />
           </div>
         </main>
+        <footer className="mt-14 text-sm text-muted-foreground lg:mt-16">
+          made by{' '}
+          <a
+            className="underline underline-offset-4 hover:text-foreground"
+            href="https://madebyentropy.com/"
+          >
+            entropy
+          </a>
+        </footer>
       </div>
     </div>
   );
