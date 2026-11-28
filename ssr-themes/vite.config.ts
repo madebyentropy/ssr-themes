@@ -2,7 +2,7 @@ import {resolve, sep} from 'node:path';
 import react from '@vitejs/plugin-react';
 import {defineConfig} from 'vite';
 import dts from 'vite-plugin-dts';
-import {inlineScriptPlugin} from './inline-script-plugin';
+import {inlineScriptPlugin} from './inline-script-plugin.ts';
 
 const entries = {
   index: resolve(import.meta.dirname, 'src/index.ts'),
@@ -16,8 +16,7 @@ const format =
     ? 'cjs'
     : 'es';
 const targetEntry = process.env.SSR_THEMES_ENTRY as
-  | keyof typeof entries
-  | undefined;
+  keyof typeof entries | undefined;
 const libEntries = targetEntry
   ? {[targetEntry]: entries[targetEntry]}
   : entries;
@@ -81,7 +80,7 @@ export default defineConfig({
               'src/script.ts',
             ],
             include: ['src/**/*.{ts,tsx}'],
-            outDir: 'dist',
+            outDirs: 'dist',
             tsconfigPath: './tsconfig.build.json',
           }),
         ]

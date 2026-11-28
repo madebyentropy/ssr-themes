@@ -3,7 +3,7 @@
     LightOrDark,
     WithSystem,
   } from 'ssr-themes';
-  import {encodeVariant, useTheme} from '$lib/theme';
+  import {encodeVariant, useTheme} from './theme';
 
   const {setSelected, selected, system} = useTheme();
   const codeClassName =

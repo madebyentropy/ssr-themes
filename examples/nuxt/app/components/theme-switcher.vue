@@ -102,14 +102,13 @@ const handleChange = (event: Event) => {
     <code
       :class="codeClassName"
       data-test-id="theme-cookie-value"
-      >{{ cookieValue }}</code
-    >. Try
+      >{{ cookieValue }}</code>. Try
     <code
       :class="codeClassName"
       data-test-id="theme-suggested-theme"
-      >{{ suggestedTheme }}</code
-    >, refresh the page, and check that the select
-    doesn't flash your system's
+      >{{ suggestedTheme }}</code>, refresh the page,
+    and check that the select doesn't flash your
+    system's
     <code
       :class="codeClassName"
       data-test-id="theme-system-setting"

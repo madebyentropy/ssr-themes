@@ -9,8 +9,7 @@ import type {LightOrDark} from '../../src';
 export type DeviceTheme = LightOrDark;
 
 let originalCookieDescriptor:
-  | PropertyDescriptor
-  | undefined;
+  PropertyDescriptor | undefined;
 let cookieStore: Record<string, string> = {};
 
 const serializeCookies = () =>

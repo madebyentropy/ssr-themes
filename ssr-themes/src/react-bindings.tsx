@@ -39,8 +39,7 @@ export interface ThemeResult<
   ) => void;
   /** Current selected theme preference */
   selected?:
-    | WithSystem<TTheme, TEnableSystem>
-    | undefined;
+    WithSystem<TTheme, TEnableSystem> | undefined;
   /** Current concrete theme applied to the document */
   resolved?: Exclude<TTheme, 'system'> | undefined;
   /** Current browser system theme */

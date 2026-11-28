@@ -138,7 +138,7 @@ function IndexPage() {
           <div className="grid items-start gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
             <section className="min-w-0 space-y-6 animate-rise animate-delay-2">
               <h1 className="font-display text-4xl leading-tight text-foreground sm:text-5xl">
-                SSR-safe theming
+                ssr-safe theming
               </h1>
               <p className="max-w-xl text-lg text-muted-foreground">
                 Theming for apps where the theme needs
@@ -158,30 +158,25 @@ function IndexPage() {
                     command={installCommand}
                   />
                 </div>
-                <div className="flex flex-col gap-2">
-                  <span className="text-[0.7rem] text-muted-foreground/80">
-                    Live demos
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {liveDemoLinks.map(link => (
-                      <Button
-                        key={link.href}
-                        asChild
-                        variant="outline"
-                        size="sm"
-                        className="bg-card/70 backdrop-blur"
+                <div className="flex flex-wrap gap-2">
+                  {liveDemoLinks.map(link => (
+                    <Button
+                      key={link.href}
+                      asChild
+                      variant="outline"
+                      size="sm"
+                      className="bg-card/70 backdrop-blur"
+                    >
+                      <a
+                        target="_blank"
+                        href={link.href}
                       >
-                        <a
-                          target="_blank"
-                          href={link.href}
-                        >
-                          {link.label}
+                        {link.label}
 
-                          <ArrowUpRight className="size-3 opacity-50" />
-                        </a>
-                      </Button>
-                    ))}
-                  </div>
+                        <ArrowUpRight className="size-3 opacity-50" />
+                      </a>
+                    </Button>
+                  ))}
                 </div>
               </div>
             </section>
@@ -209,7 +204,7 @@ function IndexPage() {
               />
             </div>
             <CodeSnippetCard
-              title="SSR setup"
+              title="ssr setup"
               description={
                 <>
                   Read the cookie on the server,

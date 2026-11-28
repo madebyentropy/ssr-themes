@@ -55,9 +55,7 @@ function IndexPage() {
             ) =>
               setSelected(
                 event.target.value as
-                  | 'light'
-                  | 'dark'
-                  | 'system',
+                  'light' | 'dark' | 'system',
               )
             }
             data-test-id="theme-selector"

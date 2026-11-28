@@ -1,6 +1,6 @@
 import solid from 'vite-plugin-solid';
 import {defineConfig} from 'vitest/config';
-import {inlineScriptPlugin} from './inline-script-plugin';
+import {inlineScriptPlugin} from './inline-script-plugin.ts';
 
 export default defineConfig({
   plugins: [

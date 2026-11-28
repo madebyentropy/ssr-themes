@@ -1,5 +1,5 @@
 <script lang="ts">
-  import {ThemeProvider} from '$lib/theme';
+  import {ThemeProvider} from '../lib/theme';
   import '../app.css';
   import type {LayoutProps} from './$types';
 
