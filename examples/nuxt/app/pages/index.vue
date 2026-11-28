@@ -3,7 +3,7 @@
     class="flex min-h-screen w-full items-center justify-center px-6"
   >
     <a
-      href="https://ssr-themes.cadams.io/"
+      href="https://ssrthemes.com/"
       aria-label="Back to documentation"
     >
       <svg

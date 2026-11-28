@@ -60,8 +60,7 @@ export const Route = createRootRoute({
       {title: 'ssr-themes'},
       {
         name: 'description',
-        content:
-          'SSR-safe dark mode and theming for TanStack Start, Next.js, and more',
+        content: 'SSR-safe theming',
       },
     ],
     links: [

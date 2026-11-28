@@ -154,31 +154,31 @@ export const frameworkStorageKey =
 
 export const liveDemoLinks = [
   {
-    href: 'https://start.ssr-themes.cadams.io',
+    href: 'https://start.ssrthemes.com',
     label: 'TanStack Start',
   },
   {
-    href: 'https://next.ssr-themes.cadams.io',
+    href: 'https://next.ssrthemes.com',
     label: 'Next.js',
   },
   {
-    href: 'https://react-router.ssr-themes.cadams.io',
+    href: 'https://react-router.ssrthemes.com',
     label: 'React Router',
   },
   {
-    href: 'https://solid.ssr-themes.cadams.io',
+    href: 'https://solid.ssrthemes.com',
     label: 'Solid',
   },
   {
-    href: 'https://svelte.ssr-themes.cadams.io',
+    href: 'https://svelte.ssrthemes.com',
     label: 'Svelte',
   },
   {
-    href: 'https://vue.ssr-themes.cadams.io',
+    href: 'https://vue.ssrthemes.com',
     label: 'Vue',
   },
   {
-    href: 'https://astro.ssr-themes.cadams.io',
+    href: 'https://astro.ssrthemes.com',
     label: 'Astro',
   },
 ] as const;
