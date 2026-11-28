@@ -138,7 +138,7 @@ function IndexPage() {
           <div className="grid items-start gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
             <section className="min-w-0 space-y-6 animate-rise animate-delay-2">
               <h1 className="font-display text-4xl leading-tight text-foreground sm:text-5xl">
-                SSR-safe dark mode and theming
+                SSR-safe theming
               </h1>
               <p className="max-w-xl text-lg text-muted-foreground">
                 Theming for apps where the theme needs
@@ -240,6 +240,15 @@ function IndexPage() {
             />
           </div>
         </main>
+        <footer className="mt-14 text-sm text-muted-foreground lg:mt-16">
+          made by{' '}
+          <a
+            className="underline underline-offset-4 hover:text-foreground"
+            href="https://madebyentropy.com/"
+          >
+            entropy
+          </a>
+        </footer>
       </div>
     </div>
   );

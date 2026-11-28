@@ -3,7 +3,7 @@ import {ThemeSwitcher} from '~/components/theme-switcher';
 export default function Home() {
   return (
     <div class="flex min-h-screen w-full items-center justify-center px-6">
-      <a href="https://ssr-themes.cadams.io/">
+      <a href="https://ssrthemes.com/">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"

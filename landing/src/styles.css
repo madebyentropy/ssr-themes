@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/jetbrains-mono';
 
 @custom-variant dark (&:where(.dark, .dark *));
 @custom-variant quartz (&:where(.quartz, .quartz *));
@@ -41,8 +42,9 @@
 :root {
   --radius: 18px;
   --font-mono:
-    ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo,
-    Monaco, Consolas, 'Liberation Mono', monospace;
+    'JetBrains Mono Variable', ui-monospace,
+    'SFMono-Regular', 'SF Mono', Menlo, Monaco,
+    Consolas, 'Liberation Mono', monospace;
   --background: oklch(0.98 0.02 80);
   --foreground: oklch(0.2 0.03 260);
   --card: oklch(0.99 0.015 80);
