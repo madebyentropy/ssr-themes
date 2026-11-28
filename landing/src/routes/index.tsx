@@ -141,7 +141,7 @@ function IndexPage() {
                 ssr-safe theming
               </h1>
               <p className="max-w-xl text-lg text-muted-foreground">
-                Theming for apps where the theme needs
+                theming for apps where the theme needs
                 to affect server-rendered HTML, not
                 just client state.
               </p>
